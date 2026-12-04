@@ -1,4 +1,6 @@
 @import './reset.css';
 @import './variaveis.css';
 
-body {}
+body {
+    background: var(--branco);
+}
