@@ -10,9 +10,8 @@
 
 button {
     cursor: pointer;
-    border: none;
 }
 
 img {
-    object-fit: fill;
+    object-fit: cover;
 }
