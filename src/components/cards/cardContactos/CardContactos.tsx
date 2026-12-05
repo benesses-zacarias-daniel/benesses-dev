@@ -2,6 +2,7 @@
 const CardContactos = () => {
     return (
         <div>
+            Contactos BZD
         </div>
     )
 }
