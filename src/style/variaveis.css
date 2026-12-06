@@ -1,16 +1,16 @@
 :root {
     --preto: #000000;
     --branco: #FFFFFF;
-    --branco-gelo: #F7F7F8;
-    --cinza-claro: #F1F1F3;
+    --brancoGelo: #F7F7F8;
+    --cinzaClaro: #F1F1F3;
 
     --texto: #1C1B1C;
-    --texto-suave: #47464B;
+    --textoSuave: #47464B;
 
     --azul: #006398;
-    --azul-escuro: #00476E;
-    --azul-claro: #E7F2FF;
+    --azulEscuro: #00476E;
+    --azulClaro: #E7F2FF;
 
     --borda: #77767B;
-    --borda-suave: #E4E1E7;
+    --bordaSuave: #E4E1E7;
 }

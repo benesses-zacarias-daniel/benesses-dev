@@ -1,13 +1,18 @@
-interface DivProps {
-    children: React.ReactNode;
-    id?: string;
+import type { ReactNode } from "react";
+
+interface ContainerDivProps {
+    children: ReactNode;
+    id?: string
     className?: string;
     onClick?: (evt: React.MouseEvent<HTMLDivElement>) => void;
 }
 
-const ContainerDiv = ({ id = "", className = "", onClick = () => { }, children }: DivProps) => {
+const ContainerDiv = ({ children, className = "", onClick = () => { }, id }: ContainerDivProps) => {
+
     return (
-        <div id={id} className={className} onClick={(evt) => { onClick?.(evt) }}>
+        <div className={className} id={id} onClick={(evt) => {
+            onClick?.(evt);
+        }}>
             {children}
         </div>
     )

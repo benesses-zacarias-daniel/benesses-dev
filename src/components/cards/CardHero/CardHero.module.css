@@ -1,0 +1,103 @@
+.containerHero,
+.areaProfissao,
+.infoPros,
+.areaInfoCont,
+.areaImg,
+.areaBtnHero,
+.info {
+    width: 100%;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.containerHero {
+    padding: 30px 10px 10px 10px;
+}
+
+.areaProfissao {
+    margin: 0px 0px 20px 0px;
+}
+
+.areaProfissao,
+.infoPros,
+.areaImg {
+    flex-direction: row;
+    align-items: center;
+}
+
+.infoPros {
+    width: 230px;
+    border: 1px solid var(--bordaSuave);
+    border-radius: 15px;
+    gap: 5px;
+    padding: 2px;
+    background: var(--azulClaro);
+    color: var(--azul);
+}
+
+.areaImg {
+    width: 150px;
+    height: 150px;
+    position: relative;
+    border-radius: 100px;
+}
+
+.infoDesc {
+    width: 100%;
+    text-align: center;
+    margin: 5px 0px 5px 0px;
+}
+
+.info,
+.areaBtnHero {
+    align-items: center;
+}
+
+.areaBtnHero {
+    margin: 10px 0px 0px 0px;
+    gap: 15px;
+}
+
+.ponto {
+    width: 7px;
+    height: 7px;
+    border-radius: 10px;
+    background: var(--azul);
+}
+
+.iconeHeroFoto {
+    width: 150px;
+    height: 150px;
+    border-radius: 100px;
+}
+
+.areaInfoCont {
+    gap: 15px;
+    align-items: center;
+}
+
+.btnExplorar,
+.btnContacto {
+    width: 160px;
+    height: 35px;
+    border: 1px solid red;
+    border-radius: 5px;
+}
+
+.iconeExp {
+    width: 20px;
+    height: 20px;
+}
+
+.btnExplorar {
+    border-color: var(--texto);
+    color: var(--branco);
+    background: var(--texto);
+}
+
+.btnContacto {
+    border-color: var(--bordaSuave);
+    background-color: transparent;
+}
