@@ -1,0 +1,12 @@
+.contaienrProjGeral,
+.contaienrProjsCont {
+    width: 100%;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.contaienrProjGeral {
+    padding: 30px 10px 20px 10px;
+}

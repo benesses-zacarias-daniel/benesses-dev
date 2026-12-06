@@ -4,7 +4,12 @@
 .areaInfoCont,
 .areaImg,
 .areaBtnHero,
-.info {
+.info,
+.areaPerfil,
+.perfilCont,
+.areaHeaderPerf,
+.areaDescPerf,
+.contPerf {
     width: 100%;
     display: flex;
     align-content: center;
@@ -22,7 +27,10 @@
 
 .areaProfissao,
 .infoPros,
-.areaImg {
+.areaImg,
+.areaPerfil,
+.areaHeaderPerf,
+.contPerf {
     flex-direction: row;
     align-items: center;
 }
@@ -58,6 +66,40 @@
 .areaBtnHero {
     margin: 10px 0px 0px 0px;
     gap: 15px;
+}
+
+.areaPerfil {
+    margin: 15px 0px 0px 0px;
+}
+
+.perfilCont {
+    width: 300px;
+    background: var(--bordaSuave);
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.areaHeaderPerf {
+    border-bottom: 1px solid var(--textoSuave);
+    padding: 0px 0px 5px 0px;
+}
+
+.iconesPerfil {
+    color: var(--azul);
+    font-weight: 800;
+}
+
+.areaHeaderPerf,
+.contPerf {
+    justify-content: space-between;
+}
+
+.contPerf {
+    margin: 5px 0px 0px 0px;
+}
+
+.areaDescPerf {
+    gap: 5px;
 }
 
 .ponto {

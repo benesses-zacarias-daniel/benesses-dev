@@ -3,6 +3,10 @@ import ContainerDiv from "../../components/common/containerDiv/ContainerDiv";
 import Header from "../../components/layout/header/Header";
 import ContainerSection from "../../components/common/containerSect/ContainerSection";
 import CardHero from "../../components/cards/CardHero/CardHero";
+import CardJornada from "../../components/cards/CardJornada/CardJornada";
+import CardProjetos from "../../components/cards/CardProjetos/CardProjetos";
+import CardHabilidades from "../../components/cards/CardHabilidades/CardHabilidades";
+import CardContactos from "../../components/cards/cardContactos/CardContactos";
 
 const UserLayout = () => {
     return (
@@ -14,6 +18,10 @@ const UserLayout = () => {
                         children={
                             <>
                                 <CardHero />
+                                <CardJornada />
+                                <CardProjetos />
+                                <CardHabilidades />
+                                <CardContactos />
                             </>
                         }
                     />

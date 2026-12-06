@@ -33,6 +33,42 @@ const CardHero = () => {
                             </div>
                         </div>
                     </div>
+                    <div className={style.areaPerfil}>
+                        <div className={style.perfilCont}>
+                            <div className={style.areaHeaderPerf}>
+                                <div className={style.perfil}>perfil.json</div>
+                                <div className={style.iconesPerfil}>
+                                    {"< >"}
+                                </div>
+                            </div>
+                            <div className={style.areaDescPerf}>
+                                <div className={style.contPerf}>
+                                    <p>
+                                        nome
+                                    </p>
+                                    <p>
+                                        Benesses Zacarias Daniel
+                                    </p>
+                                </div>
+                                <div className={style.contPerf}>
+                                    <p>
+                                        Foco
+                                    </p>
+                                    <p>
+                                        Web & Mobile
+                                    </p>
+                                </div>
+                                <div className={style.contPerf}>
+                                    <p>
+                                        loc
+                                    </p>
+                                    <p>
+                                        Nampula
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </>
             }
         />
