@@ -1,0 +1,13 @@
+.footer {
+    padding: 30px 10px 20px 10px;
+    border-top: 1px solid var(--bordaSuave);
+}
+
+.textoFooter {
+    text-align: center;
+}
+
+.nomeAutor {
+    color: var(--azulEscuro);
+    cursor: pointer;
+}

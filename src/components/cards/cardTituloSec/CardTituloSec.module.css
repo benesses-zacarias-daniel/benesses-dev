@@ -4,6 +4,14 @@
     align-content: flex-start;
     justify-content: center;
     flex-direction: column;
-    margin: 0px 0px 10px 0px;
+    padding: 0px 0px 10px 0px;
+}
+
+.containerCardSec h4 {
     color: var(--azul);
+}
+
+.containerCardSec h3 {
+    padding: 15px 0px 0px 0px;
+    color: var(--texto);
 }

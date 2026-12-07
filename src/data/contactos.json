@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "srcCont": "/src/assets/icones/email.svg",
+        "altCont": "Ícone de email",
+        "titulo": "Email",
+        "usuario": "benessesdzaniel@gmail.com",
+        "link": "mailto:benezeszdaniel@gmail.com"
+    },
+    {
+        "id": 2,
+        "srcCont": "/src/assets/icones/githubRep.svg",
+        "altCont": "Ícone de GitHub",
+        "titulo": "GitHub",
+        "usuario": "benesses-zacarias-daniel",
+        "link": "https://github.com/benesses-zacarias-daniel"
+    },
+    {
+        "id": 3,
+        "srcCont": "/src/assets/icones/whatsapp.svg",
+        "altCont": "Ícone de WhatsApp",
+        "titulo": "WhatsApp",
+        "usuario": "+258 87 000 6914",
+        "link": "https://wa.me/258870006914"
+    }
+]

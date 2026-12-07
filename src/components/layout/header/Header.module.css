@@ -31,6 +31,7 @@
     width: 150px;
     justify-content: flex-start;
     gap: 5px;
+    cursor: pointer;
 }
 
 .menuCont {

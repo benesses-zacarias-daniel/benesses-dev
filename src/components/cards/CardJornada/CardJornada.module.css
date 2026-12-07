@@ -1,12 +1,84 @@
 .containerJornadaGeral,
-.contaienrContJor {
+.contaienrContJor,
+.cardJor,
+.areaLinha,
+.areaInfoJor {
     width: 100%;
     display: flex;
     align-content: center;
     justify-content: center;
     flex-direction: column;
+    flex-wrap: wrap;
 }
 
 .containerJornadaGeral {
-    padding: 30px 10px 20px 10px;
+    padding: 20px 10px 10px 10px;
+}
+
+.cardJor {
+    height: 155px;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.areaLinha {
+    width: 20px;
+    height: 100%;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.areaBola {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 20px;
+    height: 20px;
+    border: 1px solid var(--bordaSuave);
+    border-radius: 10px;
+    background: var(--azulClaro);
+}
+
+.bola {
+    border: 2px solid var(--borda);
+    background-color: transparent;
+}
+
+.presente {
+    border: 2px solid var(--azul);
+    background: var(--azul);
+}
+
+.bola,
+.presente {
+    width: 10px;
+    height: 10px;
+    border-radius: 10px;
+}
+
+.linha {
+    width: 1px;
+    height: 150px;
+    background: var(--bordaSuave);
+}
+
+.anoJor {
+    color: var(--azul);
+    font-weight: 600;
+}
+
+.areaInfoJor {
+    justify-content: flex-start;
+}
+
+.cardJor,
+.areaLinha,
+.areaInfoJor {
+    flex-wrap: nowrap;
+}
+
+.descJor {
+    width: 100%;
+    text-align: justify;
 }

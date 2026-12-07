@@ -1,8 +1,12 @@
 import style from "./CardHero.module.css";
+//Componentes
 import ContainerSection from "../../common/containerSect/ContainerSection";
 import Img from "../../img/Img";
 import Button from "../../button/Button";
-import SetaBaixo from "../../../assets/icones/setaBaixo.svg"
+//Função de Scroll
+import scroll from "../../../utils/scroll";
+//Ícones
+import setaBaixo from "../../../assets/icones/setaBaixo.svg"
 
 const CardHero = () => {
     return (
@@ -26,46 +30,14 @@ const CardHero = () => {
                                 <Button children={
                                     <>
                                         <p>Explorar Projetos</p>
-                                        <Img src={SetaBaixo} alt={"Ícone de"} className={style.iconeExp} />
+                                        <Img src={setaBaixo} alt={"Ícone de"} className={style.iconeExp} />
                                     </>
-                                } onClick={() => { }} type={"button"} className={style.btnExplorar} />
-                                <Button children={"Projetos"} onClick={() => { }} type={"button"} className={style.btnContacto} />
-                            </div>
-                        </div>
-                    </div>
-                    <div className={style.areaPerfil}>
-                        <div className={style.perfilCont}>
-                            <div className={style.areaHeaderPerf}>
-                                <div className={style.perfil}>perfil.json</div>
-                                <div className={style.iconesPerfil}>
-                                    {"< >"}
-                                </div>
-                            </div>
-                            <div className={style.areaDescPerf}>
-                                <div className={style.contPerf}>
-                                    <p>
-                                        nome
-                                    </p>
-                                    <p>
-                                        Benesses Zacarias Daniel
-                                    </p>
-                                </div>
-                                <div className={style.contPerf}>
-                                    <p>
-                                        Foco
-                                    </p>
-                                    <p>
-                                        Web & Mobile
-                                    </p>
-                                </div>
-                                <div className={style.contPerf}>
-                                    <p>
-                                        loc
-                                    </p>
-                                    <p>
-                                        Nampula
-                                    </p>
-                                </div>
+                                } onClick={() => {
+                                    scroll("contaienrProjGeral");
+                                }} type={"button"} className={style.btnExplorar} />
+                                <Button children={"Entrar em contacto"} onClick={() => {
+                                    scroll("containerContactosGeral");
+                                }} type={"button"} className={style.btnContacto} />
                             </div>
                         </div>
                     </div>

@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "infoAno": "Atualmente",
+        "titulo": "TypeScript e expansão para mobile",
+        "desc": "Aprofundamento de React com TypeScript, utilização de interfaces e types para estruturar dados e continuidade da aprendizagem em desenvolvimento web e mobile.",
+        "actual": true
+    },
+    {
+        "id": 2,
+        "infoAno": "Projetos práticos",
+        "titulo": "Construção de projetos para diferentes necessidades",
+        "desc": "Desenvolvimento de projetos como MozFood, Near Homes, Lirio Cakes, TechPulse e Imperial Eletrônicos, aplicando os conhecimentos adquiridos em situações práticas.",
+        "actual": false
+    },
+    {
+        "id": 3,
+        "infoAno": "React",
+        "titulo": "Desenvolvimento com React",
+        "desc": "Entrada no desenvolvimento baseado em componentes, trabalhando com props, estado, navegação, organização de componentes e integração de dados em aplicações web.",
+        "actual": false
+    },
+    {
+        "id": 4,
+        "infoAno": "Evolução",
+        "titulo": "JavaScript e desenvolvimento de interfaces",
+        "desc": "Aprofundamento dos fundamentos de JavaScript e utilização de ferramentas de desenvolvimento para criar interfaces interativas e projetos próprios.",
+        "actual": false
+    },
+    {
+        "id": 5,
+        "infoAno": "Primeiros estudos",
+        "titulo": "Fundamentos do desenvolvimento web",
+        "desc": "Início do percurso de aprendizagem em programação, explorando HTML, CSS e JavaScript e construindo as primeiras páginas e experiências práticas.",
+        "actual": false
+    }
+]

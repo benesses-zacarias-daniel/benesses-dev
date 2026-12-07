@@ -1,12 +1,114 @@
 .contaienrProjGeral,
-.contaienrProjsCont {
+.contaienrProjsCont,
+.cardProj,
+.areaIconeProj,
+.areaDescProj,
+.descProj,
+.tecProjs,
+.areaVisitar,
+.tecnologias,
+.linkVisitar,
+.tecProj {
     width: 100%;
     display: flex;
+    flex-direction: column;
     align-content: center;
     justify-content: center;
-    flex-direction: column;
+    flex-wrap: wrap;
 }
 
 .contaienrProjGeral {
-    padding: 30px 10px 20px 10px;
+    padding: 20px 10px 10px 10px;
+}
+
+.contaienrProjsCont {
+    gap: 15px;
+}
+
+.cardProj {
+    width: 330px;
+    border: 1px solid var(--bordaSuave);
+    border-radius: 9px;
+    padding: 10px;
+    justify-content: flex-start;
+}
+
+.areaIconeProj {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid var(--bordaSuave);
+    border-radius: 9px;
+    height: 60px;
+    padding: 10px;
+    background: var(--cinzaClaro);
+}
+
+.areaDescProj {
+    padding: 10px 0px 0px 0px;
+}
+
+.areaDescProj h4 {
+    color: var(--textoSuave);
+}
+
+.tecProjs {
+    padding: 10px 0px 10px 0px;
+}
+
+.tecProjs h4 {
+    width: 100%;
+    padding: 0px 0px 5px 0px;
+    color: var(--textoSuave);
+}
+
+.tecnologias {
+    width: auto;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 5px;
+    padding: 0px 0px 0px 10px;
+}
+
+.ponto {
+    width: 5px;
+    height: 5px;
+    border-radius: 10px;
+    background: var(--azulEscuro);
+}
+
+.tecnologia {
+    padding: 0px 0px 2px 0px;
+}
+
+.descProj {
+    padding: 10px 0px 0px 0px;
+    text-align: justify;
+}
+
+.linkVisitar {
+    width: 115px;
+    height: 30px;
+    color: var(--azul);
+    font-weight: 500;
+}
+
+.iconeProj {
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+}
+
+.iconeVisitar {
+    transform: rotate(45deg);
+    width: 20px;
+    height: 20px;
+}
+
+.tecProj {
+    gap: 10px;
+    flex-direction: row;
+    justify-content: flex-start;
 }

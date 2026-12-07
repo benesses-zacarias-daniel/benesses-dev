@@ -18,7 +18,7 @@
 }
 
 .containerHero {
-    padding: 30px 10px 10px 10px;
+    padding: 20px 10px 10px 10px;
 }
 
 .areaProfissao {
@@ -80,13 +80,14 @@
 }
 
 .areaHeaderPerf {
-    border-bottom: 1px solid var(--textoSuave);
+    border-bottom: 1px solid var(--brancoGelo);
     padding: 0px 0px 5px 0px;
 }
 
 .iconesPerfil {
     color: var(--azul);
     font-weight: 800;
+    transform: rotate(40deg);
 }
 
 .areaHeaderPerf,

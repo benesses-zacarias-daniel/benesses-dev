@@ -1,12 +1,50 @@
 .containerContactosGeral,
-.contaienrContactosCont {
+.contaienrContactosCont,
+.cardHabs,
+.containerContactos {
     width: 100%;
     display: flex;
     align-content: center;
     justify-content: center;
     flex-direction: column;
+    flex-wrap: wrap;
 }
 
 .containerContactosGeral {
-    padding: 30px 10px 20px 10px;
+    padding: 20px 10px 35px 10px;
+}
+
+.contaienrContactosCont p {
+    padding: 0px 0px 10px 0px;
+}
+
+.cardHabs {
+    width: 340px;
+    height: 80px;
+    padding: 10px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid var(--bordaSuave);
+    border-radius: 8px;
+}
+
+.infoLink {
+    flex: 1;
+    padding: 0px 0px 0px 15px;
+}
+
+.iconeContacto {
+    width: 25px;
+    height: 25px;
+}
+
+.setaLink {
+    width: 18px;
+    height: 18px;
+    transform: rotate(40deg);
+}
+
+.containerContactos {
+    gap: 15px;
 }

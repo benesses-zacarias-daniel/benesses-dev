@@ -1,0 +1,66 @@
+[
+    {
+        "id": 1,
+        "titulo": "Desenvolvimento Web & Mobile",
+        "habilidades": [
+            {
+                "id": 1,
+                "texto": "HTML5"
+            },
+            {
+                "id": 2,
+                "texto": "CSS3"
+            },
+            {
+                "id": 3,
+                "texto": "JavaScript"
+            },
+            {
+                "id": 4,
+                "texto": "React"
+            },
+            {
+                "id": 5,
+                "texto": "TypeScript"
+            },
+            {
+                "id": 6,
+                "texto": "Apache Cordova"
+            },
+            {
+                "id": 7,
+                "texto": "Design Responsivo"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "titulo": "Backend & Ferramentas",
+        "habilidades": [
+            {
+                "id": 1,
+                "texto": "Supabase"
+            },
+            {
+                "id": 2,
+                "texto": "APIs REST"
+            },
+            {
+                "id": 3,
+                "texto": "Git"
+            },
+            {
+                "id": 4,
+                "texto": "GitHub"
+            },
+            {
+                "id": 5,
+                "texto": "Vite"
+            },
+            {
+                "id": 6,
+                "texto": "Vercel"
+            }
+        ]
+    }
+]

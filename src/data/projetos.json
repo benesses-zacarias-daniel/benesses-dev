@@ -1,0 +1,111 @@
+[
+    {
+        "id": "mozfood",
+        "srcIconeProj": "/logosPjs/lanche.svg",
+        "altIconeProj": "Ícone do MozFood",
+        "platProj": "Web",
+        "nomeProj": "MozFood",
+        "descProj": "Website desenvolvido para apresentar um serviço de alimentação e facilitar o contacto entre o negócio e os seus clientes. Inclui navegação entre páginas, apresentação de conteúdos e integração com WhatsApp, com uma interface adaptada a dispositivos móveis e computadores.",
+        "tecnProj": [
+            "React",
+            "JavaScript",
+            "HTML",
+            "CSS"
+        ],
+        "linkProj": "https://mozfood.vercel.app/"
+    },
+    {
+        "id": "near-homes",
+        "srcIconeProj": "/logosPjs/logoNear.png",
+        "altIconeProj": "Ícone do NearHomes",
+        "platProj": "Web",
+        "nomeProj": "NearHomes",
+        "descProj": "Plataforma web de apresentação e divulgação de imóveis para arrendamento. Permite organizar informações das propriedades e facilitar a consulta por pessoas à procura de casas para alugar. O projeto começou como MozHouse e evoluiu para Near Homes.",
+        "tecnProj": [
+            "React",
+            "JavaScript",
+            "HTML",
+            "CSS"
+        ],
+        "linkProj": "https://nearhomes.vercel.app/propriedades"
+    },
+    {
+        "id": "lirio-cakes",
+        "srcIconeProj": "/logosPjs/cakeLogoSF.webp",
+        "altIconeProj": "Ícone da Lírio Cakes",
+        "platProj": "Web",
+        "nomeProj": "Lírio Cakes",
+        "descProj": "Website de apresentação para uma confeitaria, pensado para dar destaque aos bolos e produtos, apresentar o negócio de forma organizada e facilitar o contacto de potenciais clientes.",
+        "tecnProj": [
+            "React",
+            "JavaScript",
+            "HTML",
+            "CSS"
+        ],
+        "linkProj": "https://liriocakes.vercel.app/"
+    },
+    {
+        "id": "imperial-eletronicos",
+        "srcIconeProj": "/logosPjs/logoIET.webp",
+        "altIconeProj": "Ícone da Imperial Eletrônicos",
+        "platProj": "Web",
+        "nomeProj": "Imperial Eletrônicos",
+        "descProj": "Website de comércio eletrónico para apresentação e gestão de produtos de uma loja de eletrónicos. Inclui uma área destinada aos clientes e funcionalidades administrativas para gerir os produtos, com integração com Supabase.",
+        "tecnProj": [
+            "React",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Supabase"
+        ],
+        "linkProj": "https://imperialelectronicos.vercel.app/"
+    },
+    {
+        "id": "techpulse",
+        "srcIconeProj": "/logosPjs/favicone.png",
+        "altIconeProj": "Ícone do TechPulse",
+        "platProj": "Web",
+        "nomeProj": "TechPulse",
+        "descProj": "Website de conteúdos e notícias sobre tecnologia, com temas como inteligência artificial, programação, cibersegurança, software e hardware. O projeto utiliza uma API para obter notícias e apresenta os conteúdos numa interface web.",
+        "tecnProj": [
+            "React",
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "API"
+        ],
+        "linkProj": "https://techpulsesite.vercel.app/"
+    },
+    {
+        "id": "dicemakhuwa",
+        "srcIconeProj": "/logosPjs/dicEmakhuwa.webp",
+        "altIconeProj": "Ícone do DicEmakhuwa",
+        "platProj": "Web & Mobile",
+        "nomeProj": "DicEmakhuwa",
+        "descProj": "Dicionário digital de Emakhuwa criado para facilitar a consulta e aprendizagem de palavras. Reúne mais de duas mil entradas, com recursos de pesquisa, tradução e apoio à pronúncia por áudio. O projeto também teve uma versão preparada com Cordova para Android.",
+        "tecnProj": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "JSON",
+            "Apache Cordova",
+            "Android Studio"
+        ],
+        "linkProj": "https://dicemakhuwa.vercel.app/"
+    },
+    {
+        "id": "centro-explicacao",
+        "srcIconeProj": "/logosPjs/logoCS.webp",
+        "altIconeProj": "Ícone do Centro de Explicação Cânion Sabino",
+        "platProj": "Web",
+        "nomeProj": "Centro de Explicação Cânion Sabino",
+        "descProj": "Website desenvolvido para apresentar um centro de explicação e organizar as informações relevantes para alunos e encarregados de educação. Projeto utilizado também para praticar React com TypeScript e a definição de estruturas de dados com tipos.",
+        "tecnProj": [
+            "React",
+            "TypeScript",
+            "HTML",
+            "CSS"
+        ],
+        "linkProj": "https://centrodeexplicacaocanionsabino.vercel.app/"
+    }
+]

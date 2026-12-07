@@ -1,11 +1,11 @@
 :root {
-    --preto: #000000;
     --branco: #FFFFFF;
     --brancoGelo: #F7F7F8;
     --cinzaClaro: #F1F1F3;
 
     --texto: #1C1B1C;
     --textoSuave: #47464B;
+    --transp: #1c1b1c58;
 
     --azul: #006398;
     --azulEscuro: #00476E;

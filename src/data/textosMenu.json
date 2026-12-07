@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "texto": "Home",
+        "sessao": "containerHero"
+    },
+    {
+        "id": 2,
+        "texto": "Sobre Mim",
+        "sessao": "contaienrSobreGeral"
+    },
+    {
+        "id": 3,
+        "texto": "Minha Jornada",
+        "sessao": "containerJornadaGeral"
+    },
+    {
+        "id": 4,
+        "texto": "Projetos Selecionados",
+        "sessao": "contaienrProjGeral"
+    },
+    {
+        "id": 5,
+        "texto": "Minha Stack",
+        "sessao": "containerHabilidades"
+    },
+    {
+        "id": 6,
+        "texto": "Contactos",
+        "sessao": "containerContactosGeral"
+    }
+]

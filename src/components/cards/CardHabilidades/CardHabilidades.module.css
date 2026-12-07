@@ -1,12 +1,36 @@
 .containerHabilidades,
-.containerContHabs {
+.containerContHabs,
+.containerTecnologiasHabs,
+.cardTec,
+.containerTecs {
     width: 100%;
     display: flex;
     align-content: center;
     justify-content: center;
     flex-direction: column;
+    flex-wrap: wrap;
 }
 
 .containerHabilidades {
-    padding: 30px 10px 20px 10px;
+    padding: 20px 10px 10px 10px;
+}
+
+.containerTecnologiasHabs h4 {
+    width: 100%;
+    padding: 0px 0px 10px 0px;
+}
+
+.cardTec {
+    width: auto;
+    padding: 10px;
+    height: 30px;
+    border: 1px solid var(--bordaSuave);
+    border-radius: 9px;
+    background-color: var(--cinzaClaro);
+}
+
+.containerTecs {
+    flex-direction: row;
+    gap: 10px;
+    margin: 0px 0px 10px 0px;
 }
