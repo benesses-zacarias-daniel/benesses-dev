@@ -1,15 +1,15 @@
 import style from "./Header.module.css";
 //Componetes
+import Sidebar from "../sidebar/Sidebar";
 import Button from "../../button/Button";
 import Img from "../../img/Img";
-//Funções
-import Sidebar from "../sidebar/Sidebar";
+//Funções  
+import scroll from "../../../utils/scroll";
 //Ícones
 import AbrirMenu from "../../../assets/icones/menuBarras.svg";
 //Jsons
 import textosMenu from "../../../data/textosMenu.json";
 import { useState } from "react";
-import reload from "../../../utils/reload";
 
 const Header = () => {
     const [showMenu, setShowMenu] = useState<boolean>(false);
@@ -22,7 +22,7 @@ const Header = () => {
         <>
             <header className={style.header}>
                 <div className={style.autor} onClick={() => {
-                    reload();
+                    scroll("containerHero");
                 }}>
                     <div className={style.ponto}></div>
                     <div className={style.nomeAutor}>

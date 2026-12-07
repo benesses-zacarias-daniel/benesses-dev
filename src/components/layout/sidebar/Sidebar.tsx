@@ -6,10 +6,10 @@ import ContainerDiv from "../../common/containerDiv/ContainerDiv";
 import ContainerSection from "../../common/containerSect/ContainerSection";
 import Img from "../../img/Img";
 import Button from "../../button/Button";
+//Funções
+import scroll from "../../../utils/scroll";
 //Ícones
 import fechar from "../../../assets/icones/fechar.svg"
-import scroll from "../../../utils/scroll";
-import reload from "../../../utils/reload";
 //Tipos
 type textosBtns = {
     id: number;
@@ -57,7 +57,7 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { }, textoBtns }:
                                         children={
                                             <>
                                                 <div className={style.autorMenu} onClick={() => {
-                                                    reload();
+                                                    scroll("containerHero");
                                                 }}>
                                                     <div className={style.pontoAutorMenu}></div>
                                                     <div className={style.nomeAutorMenu}>
