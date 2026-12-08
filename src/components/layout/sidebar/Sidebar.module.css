@@ -61,7 +61,7 @@ nav {
     height: 10px;
     border-radius: 10px;
     background: var(--azul);
-    animation: piscar 1.8s infinite;
+    animation: piscar 2s infinite;
 }
 
 @keyframes piscar {
@@ -72,7 +72,7 @@ nav {
     }
 
     50% {
-        opacity: 0.5;
+        opacity: 0.3;
     }
 }
 

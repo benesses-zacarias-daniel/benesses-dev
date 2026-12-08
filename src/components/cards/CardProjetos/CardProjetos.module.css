@@ -46,6 +46,11 @@
     background: var(--cinzaClaro);
 }
 
+.areaIconeProj div {
+    color: var(--azulEscuro);
+    font-weight: 600;
+}
+
 .areaDescProj {
     padding: 10px 0px 0px 0px;
 }
