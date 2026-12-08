@@ -78,7 +78,7 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { }, textoBtns }:
                                     />
                                     <ContainerDiv className={style.containerSessoes} id={"containerSessoes"} onClick={() => { }}
                                         children={
-                                            textoBtns.map((textoBts) => {
+                                            textoBtns.map((textoBts, pos) => {
                                                 return (
                                                     <Button key={textoBts.id} type={"button"} className={style.btnMenu} onClick={() => {
                                                         onClickOcultarMenu();
@@ -90,7 +90,7 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { }, textoBtns }:
                                                                     {textoBts.texto}
                                                                 </p>
                                                                 <div className={style.sessaoLoc}>
-                                                                    0{textoBts.id}
+                                                                    0{pos}
                                                                 </div>
                                                             </>
 
