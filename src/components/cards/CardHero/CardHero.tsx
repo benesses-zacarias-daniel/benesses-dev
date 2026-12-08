@@ -24,7 +24,7 @@ const CardHero = () => {
                             <Img src={"/img/img2.webp"} alt={"Alt"} className={style.iconeHeroFoto} />
                         </div>
                         <div className={style.info}>
-                            <h4>Benesses Zacarias Daniel</h4>
+                            <h4>Benesses Developer</h4>
                             <p className={style.infoDesc}>Portifólio de <strong>Benesses Zacarias Daniel</strong>, desenvolvedor de software Moçambicano focado em desenvolvimento web e mobile.</p>
                             <div className={style.areaBtnHero}>
                                 <Button children={
