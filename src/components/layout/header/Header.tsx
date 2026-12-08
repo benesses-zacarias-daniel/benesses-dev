@@ -26,7 +26,9 @@ const Header = () => {
                 }}>
                     <div className={style.ponto}></div>
                     <div className={style.nomeAutor}>
-                        benesses-dev
+                        <code>
+                            benesses-dev
+                        </code>
                     </div>
                 </div>
                 <div className={style.menuCont}>

@@ -61,7 +61,9 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { }, textoBtns }:
                                                 }}>
                                                     <div className={style.pontoAutorMenu}></div>
                                                     <div className={style.nomeAutorMenu}>
-                                                        benesses-dev
+                                                        <code>
+                                                            benesses-dev
+                                                        </code>
                                                     </div>
                                                 </div>
                                                 <div className={style.areaBtnOcuktar}>
@@ -90,7 +92,9 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { }, textoBtns }:
                                                                     {textoBts.texto}
                                                                 </p>
                                                                 <div className={style.sessaoLoc}>
-                                                                    0{pos}
+                                                                    <code>
+                                                                        0{pos}
+                                                                    </code>
                                                                 </div>
                                                             </>
 

@@ -42,7 +42,9 @@ const CardHabilidades = ({ habilidades }: CardHabsProps) => {
                                                                     return (
                                                                         <ContainerDiv key={habilidade.id} id={"cardTec"} className={style.cardTec} onClick={() => { }}
                                                                             children={
-                                                                                <p>{habilidade.texto}</p>
+                                                                                <code>
+                                                                                    <p>{habilidade.texto}</p>
+                                                                                </code>
                                                                             }
                                                                         />
                                                                     )
