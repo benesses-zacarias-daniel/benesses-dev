@@ -25,6 +25,7 @@
     height: 10px;
     border-radius: 10px;
     background: var(--azulEscuro);
+    animation: piscar 1.8s infinite;
 }
 
 .autor {
@@ -49,4 +50,17 @@
     height: 37px;
     border-radius: 7px;
     border: 1px solid var(--bordaSuave);
+}
+
+
+@keyframes piscar {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
 }

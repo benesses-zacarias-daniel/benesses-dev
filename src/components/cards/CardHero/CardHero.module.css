@@ -109,6 +109,7 @@
     height: 7px;
     border-radius: 10px;
     background: var(--azul);
+    animation: piscar 1.8s infinite;
 }
 
 .iconeHeroFoto {
@@ -144,4 +145,16 @@
 .btnContacto {
     border-color: var(--bordaSuave);
     background-color: transparent;
+}
+
+@keyframes piscar {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
 }

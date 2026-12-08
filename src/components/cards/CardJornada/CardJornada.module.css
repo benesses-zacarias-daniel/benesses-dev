@@ -49,6 +49,7 @@
 .presente {
     border: 2px solid var(--azul);
     background: var(--azul);
+    animation: piscar 1.8s infinite;
 }
 
 .bola,
@@ -65,7 +66,16 @@
 }
 
 .anoJor {
+    /* color: var(--texto); */
     color: var(--azul);
+}
+
+.presenteTitulo {
+    color: var(--azul);
+}
+
+.anoJor,
+.presenteTitulo {
     font-weight: 600;
 }
 
@@ -82,4 +92,17 @@
 .descJor {
     width: 100%;
     text-align: justify;
+}
+
+
+@keyframes piscar {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
 }

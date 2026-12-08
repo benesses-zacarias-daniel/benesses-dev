@@ -7,7 +7,6 @@ nav {
 }
 
 .containerMenu {
-    /* position:; */
     position: absolute;
     top: 0;
     bottom: 0;
@@ -62,6 +61,19 @@ nav {
     height: 10px;
     border-radius: 10px;
     background: var(--azul);
+    animation: piscar 1.8s infinite;
+}
+
+@keyframes piscar {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
 }
 
 .iconeMenu {
