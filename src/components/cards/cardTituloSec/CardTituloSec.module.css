@@ -9,6 +9,7 @@
 
 .containerCardSec h4 {
     color: var(--azul);
+    font-family: var(--fontMono);
 }
 
 .containerCardSec h3 {
