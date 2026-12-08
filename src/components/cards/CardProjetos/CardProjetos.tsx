@@ -70,7 +70,7 @@ const CardProjetos = ({ projetos }: CardProjetosProps) => {
                                                         <div className={style.areaVisitar}>
                                                             <a href={projs.linkProj} target={"_blank"} className={style.linkVisitar}>
                                                                 <p>
-                                                                    Vistar Projeto
+                                                                    Visitar Projeto
                                                                 </p>
                                                                 <Img src={Visitar} alt={"Ícone de seta"} className={style.iconeVisitar} />
                                                             </a>
