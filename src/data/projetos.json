@@ -1,5 +1,22 @@
 [
     {
+        "id": "dicemakhuwa",
+        "srcIconeProj": "/logosPjs/dicEmakhuwa.webp",
+        "altIconeProj": "Ícone do DicEmakhuwa",
+        "platProj": "Web & Mobile",
+        "nomeProj": "DicEmakhuwa",
+        "descProj": "Dicionário digital de Emakhuwa criado para facilitar a consulta e aprendizagem de palavras. Reúne mais de duas mil entradas, com recursos de pesquisa, tradução e apoio à pronúncia por áudio. O projeto também teve uma versão preparada com Cordova para Android.",
+        "tecnProj": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "JSON",
+            "Apache Cordova",
+            "Android Studio"
+        ],
+        "linkProj": "https://dicemakhuwa.vercel.app/"
+    },
+    {
         "id": "mozfood",
         "srcIconeProj": "/logosPjs/lanche.svg",
         "altIconeProj": "Ícone do MozFood",
@@ -13,52 +30,6 @@
             "CSS"
         ],
         "linkProj": "https://mozfood-site.vercel.app/"
-    },
-    {
-        "id": "near-homes",
-        "srcIconeProj": "/logosPjs/logoNear.webp",
-        "altIconeProj": "Ícone do NearHomes",
-        "platProj": "Web",
-        "nomeProj": "NearHomes",
-        "descProj": "Plataforma web de apresentação e divulgação de imóveis para arrendamento. Permite organizar informações das propriedades e facilitar a consulta por pessoas à procura de casas para alugar. O projeto começou como MozHouse e evoluiu para Near Homes.",
-        "tecnProj": [
-            "React",
-            "JavaScript",
-            "HTML",
-            "CSS"
-        ],
-        "linkProj": "https://nearhomes.vercel.app/propriedades"
-    },
-    {
-        "id": "lirio-cakes",
-        "srcIconeProj": "/logosPjs/cakeLogoSF.webp",
-        "altIconeProj": "Ícone da Lírio Cakes",
-        "platProj": "Web",
-        "nomeProj": "Lírio Cakes",
-        "descProj": "Website de apresentação para uma confeitaria, pensado para dar destaque aos bolos e produtos, apresentar o negócio de forma organizada e facilitar o contacto de potenciais clientes.",
-        "tecnProj": [
-            "React",
-            "JavaScript",
-            "HTML",
-            "CSS"
-        ],
-        "linkProj": "https://liriocakes.vercel.app/"
-    },
-    {
-        "id": "imperial-eletronicos",
-        "srcIconeProj": "/logosPjs/logoIET.webp",
-        "altIconeProj": "Ícone da Imperial Eletrônicos",
-        "platProj": "Web",
-        "nomeProj": "Imperial Eletrônicos",
-        "descProj": "Website de comércio eletrónico para apresentação e gestão de produtos de uma loja de eletrónicos. Inclui uma área destinada aos clientes e funcionalidades administrativas para gerir os produtos, com integração com Supabase.",
-        "tecnProj": [
-            "React",
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Supabase"
-        ],
-        "linkProj": "https://imperialelectronicos.vercel.app/"
     },
     {
         "id": "techpulse",
@@ -77,21 +48,50 @@
         "linkProj": "https://techpulsesite.vercel.app/"
     },
     {
-        "id": "dicemakhuwa",
-        "srcIconeProj": "/logosPjs/dicEmakhuwa.webp",
-        "altIconeProj": "Ícone do DicEmakhuwa",
-        "platProj": "Web & Mobile",
-        "nomeProj": "DicEmakhuwa",
-        "descProj": "Dicionário digital de Emakhuwa criado para facilitar a consulta e aprendizagem de palavras. Reúne mais de duas mil entradas, com recursos de pesquisa, tradução e apoio à pronúncia por áudio. O projeto também teve uma versão preparada com Cordova para Android.",
+        "id": "lirio-cakes",
+        "srcIconeProj": "/logosPjs/cakeLogoSF.webp",
+        "altIconeProj": "Ícone da Lírio Cakes",
+        "platProj": "Web",
+        "nomeProj": "Lírio Cakes",
+        "descProj": "Website de apresentação para uma confeitaria, pensado para dar destaque aos bolos e produtos, apresentar o negócio de forma organizada e facilitar o contacto de potenciais clientes.",
         "tecnProj": [
+            "React",
+            "JavaScript",
+            "HTML",
+            "CSS"
+        ],
+        "linkProj": "https://liriocakes.vercel.app/"
+    },
+    {
+        "id": "near-homes",
+        "srcIconeProj": "/logosPjs/logoNear.webp",
+        "altIconeProj": "Ícone do NearHomes",
+        "platProj": "Web",
+        "nomeProj": "NearHomes",
+        "descProj": "Plataforma web de apresentação e divulgação de imóveis para arrendamento. Permite organizar informações das propriedades e facilitar a consulta por pessoas à procura de casas para alugar. O projeto começou como MozHouse e evoluiu para Near Homes.",
+        "tecnProj": [
+            "React",
+            "JavaScript",
+            "HTML",
+            "CSS"
+        ],
+        "linkProj": "https://nearhomes.vercel.app/propriedades"
+    },
+    {
+        "id": "imperial-eletronicos",
+        "srcIconeProj": "/logosPjs/logoIET.webp",
+        "altIconeProj": "Ícone da Imperial Eletrônicos",
+        "platProj": "Web",
+        "nomeProj": "Imperial Eletrônicos",
+        "descProj": "Website de comércio eletrónico para apresentação e gestão de produtos de uma loja de eletrónicos. Inclui uma área destinada aos clientes e funcionalidades administrativas para gerir os produtos, com integração com Supabase.",
+        "tecnProj": [
+            "React",
             "JavaScript",
             "HTML",
             "CSS",
-            "JSON",
-            "Apache Cordova",
-            "Android Studio"
+            "Supabase"
         ],
-        "linkProj": "https://dicemakhuwa.vercel.app/"
+        "linkProj": "https://imperialelectronicos.vercel.app/"
     },
     {
         "id": "centro-explicacao",
