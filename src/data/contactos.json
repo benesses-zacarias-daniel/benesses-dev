@@ -1,7 +1,7 @@
 [
     {
         "id": 1,
-        "srcCont": "/src/assets/icones/email.svg",
+        "srcCont": "/icons/email.svg",
         "altCont": "Ícone de email",
         "titulo": "Email",
         "usuario": "benessesdzaniel@gmail.com",
@@ -9,7 +9,7 @@
     },
     {
         "id": 2,
-        "srcCont": "/src/assets/icones/githubRep.svg",
+        "srcCont": "/icons/githubRep.svg",
         "altCont": "Ícone de GitHub",
         "titulo": "GitHub",
         "usuario": "benesses-zacarias-daniel",
@@ -17,7 +17,7 @@
     },
     {
         "id": 3,
-        "srcCont": "/src/assets/icones/whatsapp.svg",
+        "srcCont": "/icons/whatsapp.svg",
         "altCont": "Ícone de WhatsApp",
         "titulo": "WhatsApp",
         "usuario": "+258 87 000 6914",

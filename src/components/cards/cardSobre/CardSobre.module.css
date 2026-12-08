@@ -11,7 +11,8 @@
 }
 
 .contaienrSobreGeral {
-    padding: 20px 10px 10px 10px;
+    padding: 30px 10px 35px 10px;
+    border-top: 1px solid var(--bordaSuave);
 }
 
 .areaImgSobre {
