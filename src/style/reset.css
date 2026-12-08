@@ -8,10 +8,6 @@
     text-decoration: none;
 }
 
-button {
-    cursor: pointer;
-}
-
 img {
     object-fit: cover;
 }

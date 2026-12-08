@@ -43,21 +43,21 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { }, textoBtns }:
         mostrarMenu && (
             <nav>
 
-                <ContainerSection className={estiloContainer} id={"containerMenu"} onClick={(evt: React.MouseEvent<HTMLElement>) => {
-                    evt.stopPropagation();
-                    if (evt.currentTarget.id === "containerMenu") {
-                        onClickOcultarMenu();
-                    }
+                <ContainerSection className={estiloContainer} id={"containerMenu"} onClick={() => {
+                    onClickOcultarMenu();
                 }}
                     children={
-                        <ContainerDiv className={style.contedeudoContaner} id={"contedeudoContaner"} onClick={() => { }}
+                        <ContainerDiv className={style.contedeudoContaner} id={"contedeudoContaner"} onClick={(evt) => {
+                            evt.stopPropagation();
+                        }}
                             children={
                                 <>
-                                    <ContainerDiv className={style.nomeAutor} id={"nomeAutor"}
+                                    <ContainerDiv className={style.nomeAutor} id={"nomeAutor"} onClick={() => { }}
                                         children={
                                             <>
                                                 <div className={style.autorMenu} onClick={() => {
                                                     scroll("containerHero");
+                                                    onClickOcultarMenu();
                                                 }}>
                                                     <div className={style.pontoAutorMenu}></div>
                                                     <div className={style.nomeAutorMenu}>
@@ -65,14 +65,18 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { }, textoBtns }:
                                                     </div>
                                                 </div>
                                                 <div className={style.areaBtnOcuktar}>
-                                                    <Button children={
-                                                        <Img src={fechar} alt={"Ícone de X"} className={style.iconeMenu} />
-                                                    } onClick={() => { }} type={"button"} className={style.btnMenOcult} />
+                                                    <Button onClick={() => {
+                                                        onClickOcultarMenu();
+                                                    }} type={"button"} className={style.btnMenOcult}
+                                                        children={
+                                                            <Img src={fechar} alt={"Ícone de X"} className={style.iconeMenu} />
+                                                        }
+                                                    />
                                                 </div>
                                             </>
                                         }
                                     />
-                                    <ContainerDiv className={style.containerSessoes} id={"containerSessoes"}
+                                    <ContainerDiv className={style.containerSessoes} id={"containerSessoes"} onClick={() => { }}
                                         children={
                                             textoBtns.map((textoBts) => {
                                                 return (

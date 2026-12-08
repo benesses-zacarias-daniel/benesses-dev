@@ -15,7 +15,7 @@ const CardSobre = () => {
                         children={
                             <>
                                 <div className={style.areaImgSobre}>
-                                    <Img src={"/img/img5.jpg"} alt={"Imagem de Benesses Zacarias Daniel"} className={style.imgSobre} />
+                                    <Img src={"/img/img5.webp"} alt={"Imagem de Benesses Zacarias Daniel"} className={style.imgSobre} />
                                 </div>
                                 <div className={style.areaDescSobre}>
                                     <p>

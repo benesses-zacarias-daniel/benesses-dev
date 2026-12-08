@@ -95,10 +95,7 @@ nav {
     height: 37px;
     border-radius: 7px;
     border: 1px solid var(--bordaSuave);
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
+    justify-content: space-between !important;
     padding: 10px;
 }
 

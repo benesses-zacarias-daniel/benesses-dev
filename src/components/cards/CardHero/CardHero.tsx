@@ -21,7 +21,7 @@ const CardHero = () => {
                     </div>
                     <div className={style.areaInfoCont}>
                         <div className={style.areaImg}>
-                            <Img src={"/img/img2.jpg"} alt={"Alt"} className={style.iconeHeroFoto} />
+                            <Img src={"/img/img2.webp"} alt={"Alt"} className={style.iconeHeroFoto} />
                         </div>
                         <div className={style.info}>
                             <h4>Benesses Zacarias Daniel</h4>

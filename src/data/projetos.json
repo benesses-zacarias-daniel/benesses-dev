@@ -16,7 +16,7 @@
     },
     {
         "id": "near-homes",
-        "srcIconeProj": "/logosPjs/logoNear.png",
+        "srcIconeProj": "/logosPjs/logoNear.webp",
         "altIconeProj": "Ícone do NearHomes",
         "platProj": "Web",
         "nomeProj": "NearHomes",
@@ -62,7 +62,7 @@
     },
     {
         "id": "techpulse",
-        "srcIconeProj": "/logosPjs/favicone.png",
+        "srcIconeProj": "/logosPjs/favicone.webp",
         "altIconeProj": "Ícone do TechPulse",
         "platProj": "Web",
         "nomeProj": "TechPulse",
