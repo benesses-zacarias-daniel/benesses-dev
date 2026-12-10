@@ -92,9 +92,7 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { }, textoBtns }:
                                                                     {textoBts.texto}
                                                                 </p>
                                                                 <div className={style.sessaoLoc}>
-                                                                    <code>
-                                                                        0{pos}
-                                                                    </code>
+                                                                    0{pos}
                                                                 </div>
                                                             </>
 
