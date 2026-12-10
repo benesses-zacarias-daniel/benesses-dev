@@ -28,13 +28,34 @@ const CardSobre = ({ infosSobre }: CardSobreProps) => {
                                 <div className={style.areaImgSobre}>
                                     <Img src={infosSobre?.srcSobre} alt={infosSobre?.altSobre} className={style.imgSobre} />
                                 </div>
-                                <div className={style.areaDescSobre}>
-                                    <p>
-                                        {infosSobre?.descsSobre[0]}
-                                    </p>
-                                    <p>
-                                        {infosSobre?.descsSobre[1]}</p>
-                                </div>
+                                <ContainerDiv className={style.areaDescSobre} onClick={() => { }}
+                                    children={
+
+                                        <em>
+                                            {infosSobre?.descsSobre?.map((desc, pos) => {
+                                                if (pos === 0) {
+                                                    return (
+                                                        <p key={pos}>"{desc}</p>
+                                                    )
+                                                } else if (pos > 0 && pos < infosSobre?.descsSobre?.length - 1) {
+                                                    return (
+                                                        <>
+                                                            <p key={pos}>
+                                                                {desc}</p>
+                                                        </>
+                                                    )
+                                                } else {
+                                                    return (
+                                                        <>
+                                                            <p key={pos}>{desc}"</p>
+                                                        </>
+                                                    )
+                                                }
+
+                                            })}
+                                        </em>
+                                    }
+                                />
                             </>
                         }
                     />
