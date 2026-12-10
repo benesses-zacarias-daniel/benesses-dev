@@ -16,7 +16,9 @@ const CardHero = () => {
                     <div className={style.areaProfissao}>
                         <div className={style.infoPros}>
                             <div className={style.ponto}></div>
-                            <div className={style.profs}> Desenvolvedor Web & Mobile</div>
+                            <div className={style.profs}>
+                                Desenvolvedor Web & Mobile
+                            </div>
                         </div>
                     </div>
                     <div className={style.areaInfoCont}>

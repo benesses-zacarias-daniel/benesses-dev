@@ -49,3 +49,9 @@
 .containerContactos {
     gap: 15px;
 }
+
+@media only screen and (min-width:500px) {
+    .containerContactos {
+        flex-direction: row;
+    }
+}

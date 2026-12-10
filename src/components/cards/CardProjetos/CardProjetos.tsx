@@ -42,26 +42,37 @@ const CardProjetos = ({ projetos }: CardProjetosProps) => {
                                                         <div className={style.areaIconeProj}>
                                                             <Img src={projs.srcIconeProj} alt={projs.altIconeProj} className={style.iconeProj} />
                                                             <div className={style.platProj}>
-                                                                {projs.platProj}
+                                                                <code>
+                                                                    {projs.platProj}
+                                                                </code>
                                                             </div>
                                                         </div>
 
                                                         <div className={style.areaDescProj}>
-                                                            <h4>{projs.nomeProj}</h4>
+                                                            <h4>
+                                                                {projs.nomeProj}
+                                                            </h4>
                                                             <div className={style.descProj}>
                                                                 {projs.descProj}
                                                             </div>
                                                         </div>
 
                                                         <div className={style.tecProjs}>
-                                                            <h4>Tecnologias</h4>
+
+                                                            <h4>
+                                                                Tecnologias
+                                                            </h4>
                                                             <ContainerDiv id={"tecProj"} className={style.tecProj} onClick={() => { }}
                                                                 children={
                                                                     projs?.tecnProj?.map((tecns, pos) => {
                                                                         return (
                                                                             <div key={pos} className={style.tecnologias}>
                                                                                 <div className={style.ponto}></div>
-                                                                                <div className={style.tecnologia}>{tecns}</div>
+                                                                                <div className={style.tecnologia}>
+                                                                                    <code>
+                                                                                        {tecns}
+                                                                                    </code>
+                                                                                </div>
                                                                             </div>
                                                                         )
                                                                     })

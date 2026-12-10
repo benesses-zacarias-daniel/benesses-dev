@@ -4,8 +4,19 @@ import ContainerDiv from "../../common/containerDiv/ContainerDiv";
 import ContainerSection from "../../common/containerSect/ContainerSection";
 import CardTituloSec from "../cardTituloSec/CardTituloSec";
 import Img from "../../img/Img";
+//Tipos
 
-const CardSobre = () => {
+type SobreProps = {
+    srcSobre: string;
+    altSobre: string;
+    descsSobre: string[];
+}
+
+type CardSobreProps = {
+    infosSobre: SobreProps;
+};
+
+const CardSobre = ({ infosSobre }: CardSobreProps) => {
     return (
         <ContainerSection id={"contaienrSobreGeral"} className={style.contaienrSobreGeral} onClick={() => { }}
             children={
@@ -15,15 +26,14 @@ const CardSobre = () => {
                         children={
                             <>
                                 <div className={style.areaImgSobre}>
-                                    <Img src={"/img/img5.webp"} alt={"Imagem de Benesses Zacarias Daniel"} className={style.imgSobre} />
+                                    <Img src={infosSobre?.srcSobre} alt={infosSobre?.altSobre} className={style.imgSobre} />
                                 </div>
                                 <div className={style.areaDescSobre}>
                                     <p>
-                                        Sou Benesses Zacarias Daniel, desenvolvedor de software moçambicano que gosta de transformar ideias complexas de produtos em interfaces claras e responsivas e em sistemas de software fiáveis.
+                                        {infosSobre?.descsSobre[0]}
                                     </p>
                                     <p>
-                                        O meu trabalho une a engenharia web moderna ao desenvolvimento mobile multiplataforma, com forte foco em código legível, fluxos de utilizador bem pensados e desempenho em dispositivos reais.
-                                    </p>
+                                        {infosSobre?.descsSobre[1]}</p>
                                 </div>
                             </>
                         }

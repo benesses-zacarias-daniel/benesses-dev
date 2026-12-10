@@ -3,14 +3,16 @@ import style from "./Footer.module.css";
 import scroll from "../../../utils/scroll";
 
 const Footer = () => {
-    const hora = new Date().getFullYear();
+    const ano = new Date().getFullYear();
 
     return (
         <footer className={style.footer}>
             <div className={style.textoFooter}>
-                © {hora} Todos os direitos reservados - Desenvolvido por <strong className={style.nomeAutor} onClick={() => {
+                © {ano} Todos os direitos reservados - Desenvolvido por <strong className={style.nomeAutor} onClick={() => {
                     scroll("containerHero");
-                }}>Benesses Zacarias Daniel</strong> -  Nampula, Moçambique
+                }}>
+                    <abbr title="Benesses Zacarias Daniel">BZD</abbr>
+                </strong> -  Nampula, Moçambique
             </div>
         </footer>
     )

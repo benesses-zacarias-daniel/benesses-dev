@@ -15,6 +15,7 @@ import jornada from "../../data/jornada.json";
 import projetos from "../../data/projetos.json";
 import habilidades from "../../data/habilidades.json";
 import contactos from "../../data/contactos.json";
+import sobre from "../../data/sobre.json";
 
 const UserLayout = () => {
 
@@ -27,7 +28,7 @@ const UserLayout = () => {
                         children={
                             <>
                                 <CardHero />
-                                <CardSobre />
+                                <CardSobre infosSobre={sobre} />
                                 <CardJornada jornada={jornada} />
                                 <CardProjetos projetos={projetos} />
                                 <CardHabilidades habilidades={habilidades} />
