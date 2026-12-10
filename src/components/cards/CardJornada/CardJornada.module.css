@@ -49,7 +49,11 @@
 .presente {
     border: 2px solid var(--azul);
     background: var(--azul);
-    animation: piscar 1.8s infinite;
+    animation: piscar 2s infinite;
+}
+
+.code {
+    font-weight: 800;
 }
 
 .bola,

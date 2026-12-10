@@ -40,7 +40,7 @@ const CardJornada = ({ jornada }: CardJornadaProps) => {
                                                         <div className={style.areaInfoJor}>
                                                             <h4>
                                                                 <p className={`${style.anoJor} ${jor.actual ? style.presenteTitulo : ""}`}>
-                                                                    <code>
+                                                                    <code className={style.code}>
                                                                         {jor.infoAno}
                                                                     </code>
                                                                 </p>
