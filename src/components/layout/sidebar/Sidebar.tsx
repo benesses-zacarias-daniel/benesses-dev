@@ -41,6 +41,7 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { }, textoBtns }:
     return (
 
         mostrarMenu && (
+
             <nav>
 
                 <ContainerSection className={estiloContainer} id={"containerMenu"} onClick={() => {
@@ -110,6 +111,7 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { }, textoBtns }:
                     }
                 />
             </nav>
+
         )
 
     );
