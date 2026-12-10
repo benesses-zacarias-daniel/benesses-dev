@@ -1,5 +1,4 @@
-.footer,
-.textoFooter {
+.footer {
     width: 100%;
     display: flex;
     flex-direction: column;
@@ -10,8 +9,8 @@
 }
 
 .textoFooter {
-    flex-direction: row;
-    gap: 5px;
+    width: 100%;
+    text-align: center;
 
 }
 

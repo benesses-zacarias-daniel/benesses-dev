@@ -6,10 +6,14 @@ import CardTituloSec from "../cardTituloSec/CardTituloSec";
 import Img from "../../img/Img";
 //Tipos
 
+type descsSobre = {
+    id: number;
+    texto: string;
+}
 type SobreProps = {
     srcSobre: string;
     altSobre: string;
-    descsSobre: string[];
+    descsSobre: descsSobre[];
 }
 
 type CardSobreProps = {
@@ -33,24 +37,11 @@ const CardSobre = ({ infosSobre }: CardSobreProps) => {
 
                                         <em>
                                             {infosSobre?.descsSobre?.map((desc, pos) => {
-                                                if (pos === 0) {
-                                                    return (
-                                                        <p key={pos}>"{desc}</p>
-                                                    )
-                                                } else if (pos > 0 && pos < infosSobre?.descsSobre?.length - 1) {
-                                                    return (
-                                                        <>
-                                                            <p key={pos}>
-                                                                {desc}</p>
-                                                        </>
-                                                    )
-                                                } else {
-                                                    return (
-                                                        <>
-                                                            <p key={pos}>{desc}"</p>
-                                                        </>
-                                                    )
-                                                }
+
+                                                return (
+                                                    <p key={desc.id}>{`${pos === 0 ? '" ' : ""}${desc.texto} ${pos === infosSobre?.descsSobre?.length - 1 ? ' "' : ""}`} </p>
+                                                )
+
 
                                             })}
                                         </em>
